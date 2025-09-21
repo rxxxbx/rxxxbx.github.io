@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body{
+    font-family: 'Poppins', sans-serif;
+}
+.menu
+{
+    opacity: 0.2;
+    padding: 10px;
+    min-height: 6vh;
+    border-radius: 7px; 
+    align-items: center;
+    gap: 10px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 4px 8px 0 rgba(92, 92, 92, 0.2), 0 6px 20px 0 rgba(112, 112, 112, 0.19);
+}
+
+
+
+.containertarget
+{
+    opacity: 0.2;
+
+
+    border-radius: 15px; 
+    align-items: center;
+    max-width: 320px;
+   margin: 100px auto;
+
+     padding: 10px 30px;
+    
+    justify-content: center;
+    box-shadow: 0 4px 8px 0 rgba(92, 92, 92, 0.2), 0 6px 20px 10px rgba(112, 112, 112, 0.19);
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+
+form h2{
+   margin-bottom: 10px;
+}
+form h4{
+   margin-bottom: 40px;
+   font-weight: normal;
+}
+form h4 span{
+   color:  blue;
+   font-weight: bold;
+   text-decoration: underline;
+}
+form label{
+   display: block;
+   margin-bottom: 10px;
+   padding-left: 5px;
+}
+form input, form textarea{
+   display: block;
+   width:  100%;
+   padding: 10px;	
+   margin-bottom: 10px;
+   font-size: 16px;
+   border:  thin solid #434242;
+   margin-bottom: 30px;
+}
+form select{
+   display: block;
+   width:  100%;
+   margin-bottom: 10px;
+   padding: 10px;
+   font-size: 16px;
+   border:  thin solid #434242;
+ 
+   color: #555;
+}
+
+form textarea{
+   min-height: 150px;
+}
+form input::placeholder{
+   font-size: 16px;
+}
+.error{
+   margin-top: 30px;
+   color: #af0c0c;
+}
+.success{
+   margin-top: 30px;
+   color: green;
+}
+
+input
+{
+    opacity: 2;
+    background: #202020;
+    padding: 7px;
+     border: solid #434242 1px;
+    color: white;
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.5s;
+    
+}
+input:hover
+{
+  transition: 0.5s;
+ 
+    background: #202020;
+     
+     border: solid #434242 1px;
+    color: white;
+       background: #434242;
+    border-color: #7e7e7e;
+    
+}
+input:focus
+{
+      border: solid #434242 1px;
+       border-color: solid #434242 1px;
+          background: #434242;
+    border-color: #7e7e7e;
+}
+
+
+.sectorleft{
+     justify-content: left;
+    align-items: center;
+    gap: 10px;
+    display: flex;
+   flex-direction: row;
+}
+.sectorright{
+        justify-content: right;
+    align-items: center;
+    gap: 10px;
+    display: flex;
+   flex-direction: row-reverse;
+}
+.bottonshit
+{
+    background: #202020;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    transition: 0.5s;
+    border-style: solid;
+    border-color: #202020;
+    cursor: pointer;
+   text-decoration: none;
+   font-family: 'Poppins', sans-serif;
+}
+.bottonshit:hover
+{
+    background: #434242;
+    border-color: #7e7e7e;
+    border-style: solid;
+    transition: 0.5s;
+}
+.selected
+{
+    background: #434242;
+    border-color: #7e7e7e;
+    border-style: solid;
+    cursor: auto;
+   text-decoration: none;
+    
+}
+.imagesvg
+{
+    fill: white;
+    width: 20px;
+   
+}
